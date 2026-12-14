@@ -1,35 +1,9 @@
 # Elixir
 
-Repositório dedicado ao estudo e desenvolvimento de projetos utilizando a linguagem de programação Elixir.
+Listas e projetos da disciplina de Programação Funcional.
 
-## Objetivos
-
-- Aprender os fundamentos da linguagem Elixir.
-- Aplicar conceitos do paradigma de Programação Funcional.
-- Desenvolver soluções para listas de exercícios acadêmicos.
-- Criar projetos práticos para aprofundar os conhecimentos na linguagem.
-
-## Estrutura do repositório
-
-```text
-Elixir/
-├── estudos_elixir/
-│   └── README.md
-└── projetos/
-    └── README.md
-```
-
-### Estudos Elixir
-
-Diretório destinado às atividades e listas de exercícios da disciplina de Programação Funcional.
-
-### Projetos
-
-Diretório destinado ao desenvolvimento de projetos independentes utilizando Elixir.
-
-## Tecnologias
-
-- Elixir
-- Erlang/OTP
-- Git e GitHub
-- Visual Studio Code
+| Atividade | Status |
+| --- | --- |
+| [Lista de exercícios AV2](estudos_elixir/ativ_list_exer_av2/) | Oito soluções em Elixir. |
+| [Agenda de contatos](projetos/agenda-cli/) | Protótipo incompleto. Operações sobre contatos em memória. |
+| Bot para Discord | Código-fonte pendente de localização. |
