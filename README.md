@@ -1,9 +1,4 @@
-# Elixir
+# Programação funcional com Elixir
 
-Listas e projetos da disciplina de Programação Funcional.
-
-| Atividade | Status |
-| --- | --- |
-| [Lista de exercícios AV2](estudos_elixir/ativ_list_exer_av2/) | Oito soluções em Elixir. |
-| [Agenda de contatos](projetos/agenda-cli/) | Protótipo incompleto. Operações sobre contatos em memória. |
-| Bot para Discord | Código-fonte pendente de localização. |
+- [Agenda de contatos](projetos/agenda-cli/) — protótipo com cadastro, edição, exclusão, busca e listagem em memória.
+- [Exemplos em Elixir](exemplos/) — recursão, processamento de texto, validação de mapas e cálculo de indicadores.
